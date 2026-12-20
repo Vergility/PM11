@@ -1,0 +1,24 @@
+{
+  "variant": 1,
+  "domain": "Магазин спортивной обуви",
+  "database": "pm11_v01",
+  "counts": {
+    "product": 5,
+    "size": 2,
+    "stock_item": 10,
+    "customer": 2,
+    "sales_order": 1,
+    "order_line": 1
+  },
+  "sums": {
+    "stock_total": 19,
+    "historical_total": "101.00"
+  },
+  "price_rollback_check": {
+    "product": "Кроссовки для бега",
+    "before_price": "101.00",
+    "after_price": "118.00",
+    "restored_price": "101.00",
+    "historical_total": "101.00"
+  }
+}
